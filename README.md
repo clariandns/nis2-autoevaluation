@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/clariandns/nis2-autoevaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/clariandns/nis2-autoevaluation/actions/workflows/tests.yml)
 
-![Le résultat : score de maturité global et score par famille de mesures](docs/capture.jpg)
+![Le résultat : score de maturité global et score par famille de mesures](docs/capture.png)
 
 La directive NIS2 (UE 2022/2555) impose dix familles de mesures de gestion des risques à des milliers d'entreprises industrielles. Ce projet transforme ces dix familles en trente questions concrètes pour une usine, calcule un score de maturité par famille et produit un plan d'action classé par priorité.
 

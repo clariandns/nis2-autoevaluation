@@ -1,5 +1,9 @@
 # Auto-évaluation cybersécurité d'un site industriel (NIS2)
 
+[![tests](https://github.com/clariandns/nis2-autoevaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/clariandns/nis2-autoevaluation/actions/workflows/tests.yml)
+
+![Le résultat : score de maturité global et score par famille de mesures](docs/capture.jpg)
+
 La directive NIS2 (UE 2022/2555) impose dix familles de mesures de gestion des risques à des milliers d'entreprises industrielles. Ce projet transforme ces dix familles en trente questions concrètes pour une usine, calcule un score de maturité par famille et produit un plan d'action classé par priorité.
 
 C'est un outil de préparation : il aide à savoir par où commencer. Il ne remplace ni un audit ni la lecture des textes.
@@ -47,7 +51,8 @@ uv run pytest
 
 ## Limites
 
-- Les questions et les poids sont ma lecture de l'article 21, paragraphe 2, points a) à j). Ils n'ont pas été validés par un juriste ni par un auditeur.
+- Les dix familles de mesures (article 21, paragraphe 2, points a à j), le délai d'alerte de 24 heures (article 23) et la formation des dirigeants (article 20) ont été vérifiés sur le texte français publié sur EUR-Lex le 5 décembre 2026.
+- La formulation des trente questions et leurs poids sont ma lecture de ces mesures pour une usine. Ils n'ont pas été validés par un juriste ni par un auditeur.
 - La directive s'applique à travers la loi de chaque pays : les obligations précises d'une entreprise dépendent de sa transposition nationale.
 - Les réponses ne sont pas enregistrées : elles disparaissent quand on ferme la page.
 
